@@ -1,4 +1,3 @@
-```markdown
 # GitHub Security Advisories Analysis (2017–2026)
 
 An empirical, data-driven analysis of global vulnerability ecosystem characteristics, exploitation probabilities, and publication patterns. This study parses, cleans, and cross-references thousands of active security records across 12 package management ecosystems to answer critical questions regarding modern software supply-chain security.
@@ -92,4 +91,3 @@ Our data engineering pipeline is structured cleanly into five distinct stages:
 3. Upload the raw dataset file: `GitHub_Security_Advisories_2017_2026_v2.zip`.
 4. Run all subsequent cells sequentially from top to bottom.
 5. The final cell will automatically zip and compile all tidy datasets, descriptive statistics tables, and vector graphics into an exportable file: `Our_GitHub_Security_Results.zip`.
-```
